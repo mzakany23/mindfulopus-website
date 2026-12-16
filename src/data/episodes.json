@@ -1,10 +1,157 @@
 {
   "episodes": [
     {
+      "id": 35,
+      "title": "The Musicians' Holiday Toolkit: 5 Ways to Mindfully Support Yourself, On & Off Stage",
+      "description": "S3 Ep.11: The holidays can be a particularly busy time for musicians. If you are in the middle of Nutcracker season, I see you and I send you so much love. In this short solo episode, I share five tips for getting through the season with your well-being in mind, whether you are playing a lot or not.",
+      "date": "2026-12-15",
+      "duration": "12:43",
+      "season": 3,
+      "links": {
+        "spotify": "https://open.spotify.com/search/MindfulOpus%20podcast",
+        "youtube": "https://www.youtube.com/watch?v=IexVA7_-L6A",
+        "applePodcast": "https://podcasts.apple.com/us/podcast/mindfulopus/id1843249943"
+      },
+      "youtubeId": "IexVA7_-L6A",
+      "thumbnail": "/assets/images/episodes/IexVA7_-L6A.jpg",
+      "youtubeTitle": "5 Mindful Holiday Tips for Classical Musicians | The Holiday Toolkit",
+      "youtubePublished": "2026-12-15",
+      "thumbnailRemote": "https://i.ytimg.com/vi/IexVA7_-L6A/sddefault.jpg",
+      "thumbnailWidth": 640,
+      "thumbnailHeight": 480,
+      "episodeNumber": 11
+    },
+    {
+      "id": 34,
+      "title": "Restrung: Vijay Gupta On Truth-Telling and Singing His Own Song",
+      "description": "S3 Ep.10: I sit down with violinist, author and speaker Vijay Gupta to talk about his memoir, Restrung: A Memoir of Music and Transformation. We talk about the expectations we inherit, what it can take to listen for our own voice, and what gets in the way of that listening. This conversation includes strong language.",
+      "date": "2026-12-01",
+      "duration": "01:08:34",
+      "season": 3,
+      "links": {
+        "spotify": "https://open.spotify.com/search/MindfulOpus%20podcast",
+        "youtube": "https://www.youtube.com/watch?v=07jtGqCv6RA",
+        "applePodcast": "https://podcasts.apple.com/us/podcast/mindfulopus/id1843249943"
+      },
+      "youtubeId": "07jtGqCv6RA",
+      "thumbnail": "/assets/images/episodes/07jtGqCv6RA.jpg",
+      "youtubeTitle": "Restrung: Vijay Gupta On Truth-Telling and Singing His Own Song",
+      "youtubePublished": "2026-12-01",
+      "thumbnailRemote": "https://i.ytimg.com/vi/07jtGqCv6RA/maxresdefault.jpg",
+      "thumbnailWidth": 1280,
+      "thumbnailHeight": 720,
+      "episodeNumber": 10
+    },
+    {
+      "id": 33,
+      "title": "A Birthday Reflection: New Job, New Identity, And the Little Voice that Guided Me Here",
+      "description": "S3 Ep.9: On my first birthday since leaving The Cleveland Orchestra after 20 years, I reflect on the small voice that helped me find my way here. I share how following my curiosity into yoga and coaching, even while worrying about what other people would think, opened up a life I could not have planned in advance.",
+      "date": "2026-11-17",
+      "duration": "17:38",
+      "season": 3,
+      "links": {
+        "spotify": "https://open.spotify.com/search/MindfulOpus%20podcast",
+        "youtube": "https://www.youtube.com/watch?v=LRTaShZcWeg",
+        "applePodcast": "https://podcasts.apple.com/us/podcast/mindfulopus/id1843249943"
+      },
+      "youtubeId": "LRTaShZcWeg",
+      "thumbnail": "/assets/images/episodes/LRTaShZcWeg.jpg",
+      "youtubeTitle": "A Birthday Reflection: New Job, New Identity, And the Little Voice that Guided Me Here",
+      "youtubePublished": "2026-11-17",
+      "thumbnailRemote": "https://i.ytimg.com/vi/LRTaShZcWeg/maxresdefault.jpg",
+      "thumbnailWidth": 1280,
+      "thumbnailHeight": 720,
+      "episodeNumber": 9
+    },
+    {
+      "id": 32,
+      "title": "Let Doubt In: Alex Pride's Secrets to a Winning Audition",
+      "description": "S3 Ep.8: I talk with trumpet player Alex Pride about auditioning for the Cincinnati Symphony chair his father once held—and the pressure of trying to win a job he was already doing on a temporary basis. We explore the work that helped him feel he had already won before the committee offered him the position.",
+      "date": "2026-11-03",
+      "duration": "01:01:21",
+      "season": 3,
+      "links": {
+        "spotify": "https://open.spotify.com/search/MindfulOpus%20podcast",
+        "youtube": "https://www.youtube.com/watch?v=OWysk_Xu_N4",
+        "applePodcast": "https://podcasts.apple.com/us/podcast/mindfulopus/id1843249943"
+      },
+      "youtubeId": "OWysk_Xu_N4",
+      "thumbnail": "/assets/images/episodes/OWysk_Xu_N4.jpg",
+      "youtubeTitle": "Let Doubt In: Alex Pride's Secrets to a Winning Audition",
+      "youtubePublished": "2026-11-03",
+      "thumbnailRemote": "https://i.ytimg.com/vi/OWysk_Xu_N4/maxresdefault.jpg",
+      "thumbnailWidth": 1280,
+      "thumbnailHeight": 720,
+      "episodeNumber": 8
+    },
+    {
+      "id": 31,
+      "title": "Gap vs. Gain: A More Joyful Path to Musical Excellence",
+      "description": "S3 Ep.7: When I’m working toward a performance or audition, it’s easy to measure the distance between where I am and where I want to be. In this solo episode, I explore a different question: how far have I already come?",
+      "date": "2026-10-20",
+      "duration": "30:15",
+      "season": 3,
+      "links": {
+        "spotify": "https://open.spotify.com/search/MindfulOpus%20podcast",
+        "youtube": "https://www.youtube.com/watch?v=3IDfCdxkAQ0",
+        "applePodcast": "https://podcasts.apple.com/us/podcast/mindfulopus/id1843249943"
+      },
+      "youtubeId": "3IDfCdxkAQ0",
+      "thumbnail": "/assets/images/episodes/3IDfCdxkAQ0.jpg",
+      "youtubeTitle": "Gap vs. Gain: A More Joyful Path to Musical Excellence",
+      "youtubePublished": "2026-10-20",
+      "thumbnailRemote": "https://i.ytimg.com/vi/3IDfCdxkAQ0/maxresdefault.jpg",
+      "thumbnailWidth": 1280,
+      "thumbnailHeight": 720,
+      "episodeNumber": 7
+    },
+    {
+      "id": 30,
+      "title": "From Getting Busy to Getting Happy: Finding Your Own Path with Mike Block",
+      "description": "S3 Ep.6: What if the goal of your music career isn’t to get busy, but to get happy? I sit down with my longtime friend, cellist Mike Block, for an honest conversation about conservatory pressure, curiosity, and finding a path that feels like your own.",
+      "date": "2026-10-06",
+      "duration": "58:21",
+      "season": 3,
+      "links": {
+        "spotify": "https://open.spotify.com/search/MindfulOpus%20podcast",
+        "youtube": "https://www.youtube.com/watch?v=KtG81zCgMtA",
+        "applePodcast": "https://podcasts.apple.com/us/podcast/mindfulopus/id1843249943"
+      },
+      "youtubeId": "KtG81zCgMtA",
+      "thumbnail": "/assets/images/episodes/KtG81zCgMtA.jpg",
+      "youtubeTitle": "From Getting Busy to Getting Happy: Finding Your Own Path with Mike Block",
+      "youtubePublished": "2026-10-06",
+      "thumbnailRemote": "https://i.ytimg.com/vi/KtG81zCgMtA/maxresdefault.jpg",
+      "thumbnailWidth": 1280,
+      "thumbnailHeight": 720,
+      "episodeNumber": 6
+    },
+    {
+      "id": 29,
+      "title": "Five Things I Wish I'd Known in Music School",
+      "description": "S3 Ep.5: I’m popping in with a bonus episode to share five lessons I wish I’d known in my own conservatory years. I talk about why mistakes belong in the learning process, what procrastination might be trying to protect you from, and why taking care of yourself matters just as much as practicing.",
+      "date": "2026-09-29",
+      "duration": "22:12",
+      "season": 3,
+      "links": {
+        "spotify": "https://open.spotify.com/search/MindfulOpus%20podcast",
+        "youtube": "https://www.youtube.com/watch?v=svBBS4RTzgU",
+        "applePodcast": "https://podcasts.apple.com/us/podcast/mindfulopus/id1843249943"
+      },
+      "youtubeId": "svBBS4RTzgU",
+      "thumbnail": "/assets/images/episodes/svBBS4RTzgU.jpg",
+      "youtubeTitle": "5 Things I Wish I'd Known in Music School",
+      "youtubePublished": "2026-09-29",
+      "thumbnailRemote": "https://i.ytimg.com/vi/svBBS4RTzgU/maxresdefault.jpg",
+      "thumbnailWidth": 1280,
+      "thumbnailHeight": 720,
+      "episodeNumber": 5
+    },
+    {
       "id": 28,
       "title": "The Myth of Having It All Figured Out: Impostor Syndrome and The Pressures Of Being A Performing Artist",
       "description": "S3 Ep.4: What happens when, from the outside, you look like you’re thriving and have it all figured out—but on the inside, you’re riddled with self-doubt, a noisy inner critic, and the fear that one mistake could expose you? In this solo episode, I’m exploring imposter syndrome and the unique pressures that come with being a performing artist, especially in classical music.",
-      "date": "2026-09-21",
+      "date": "2026-09-22",
       "duration": "26:36",
       "season": 3,
       "links": {
